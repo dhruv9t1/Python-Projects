@@ -1,0 +1,6 @@
+One day, {name} went to {place}.
+There, {name} saw a {adjective} {animal}.
+The {animal} was trying to {verb}!
+{name} was so hungry, so {name} ate some {food}.
+Then {name} and the {animal} became best friends.
+The End!
